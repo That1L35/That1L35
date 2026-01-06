@@ -1,16 +1,78 @@
-## Hi there 👋
+# About Me
 
-<!--
-**That1L35/That1L35** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hi, I'm **L35**.
 
-Here are some ideas to get you started:
+I write code.
+Sometimes it works.
+Sometimes it works and I don’t know why.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Who Am I
+
+- Lua / Roblox scripter
+- Professional bug creator
+
+I don’t write clean code.
+I write **survivable** code.
+
+---
+
+## What I Build
+
+- GUIs that look questionable but function perfectly
+- ESP / Hitbox / random game systems
+- Scripts that should not work, but do
+
+If my code make dev delete something in there games,
+good.
+That means it’s powerful.
+Like in **Purgatory**
+
+---
+
+## Development Process
+
+1. Have an idea  
+2. Write code  
+3. Break the game  
+4. Fix the wrong thing  
+5. Somehow it works  
+
+Repeat until release.
+
+---
+
+## Code Quality Guarantee
+
+- 0% best practices
+- 100% real-world usage
+- Comments written only when I’m confused
+- Variable names chosen under pressure
+
+---
+
+## Debugging Skills
+
+- Print spam
+- Random waits
+- Turning it off and on
+- “Let’s rewrite the whole thing” technique
+
+---
+
+## Philosophy
+
+If it works, don’t touch it.  
+If it doesn’t work, touch everything.
+
+Clean code is optional.  
+Working code is mandatory.
+
+---
+
+## Final Warning
+
+You are free to use my scripts 
+
+You are not free from the consequences.

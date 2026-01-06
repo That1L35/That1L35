@@ -27,7 +27,7 @@ I write **survivable** code.
 If my code make dev delete something in there games,
 good.
 That means it’s powerful.
-Like in **Purgatory**
+**Just like in* **Purgatory**
 
 ---
 
